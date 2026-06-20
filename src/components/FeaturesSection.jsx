@@ -19,7 +19,7 @@ const FeaturesSection = () => {
                         <div className="w-14 h-14 bg-emerald-500/10 text-emerald-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-[0_0_20px_rgba(16,185,129,0.15)]">
                             <FaBolt />
                         </div>
-                        <h4 className="text-xl font-bold text-white mb-3">Instant Setup</h4>
+                        <h3 className="text-xl font-bold text-white mb-3">Instant Setup</h3>
                         <p className="text-slate-400 leading-relaxed text-sm">
                             Start streaming in just a few minutes with a quick and hassle-free installation process. No technical expertise required.
                         </p>
@@ -29,7 +29,7 @@ const FeaturesSection = () => {
                         <div className="w-14 h-14 bg-pink-500/10 text-pink-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-[0_0_20px_rgba(236,72,153,0.15)]">
                             <FaShieldAlt />
                         </div>
-                        <h4 className="text-xl font-bold text-white mb-3">Secure & Private Streaming</h4>
+                        <h3 className="text-xl font-bold text-white mb-3">Secure & Private Streaming</h3>
                         <p className="text-slate-400 leading-relaxed text-sm">
                             Enjoy a safe viewing experience with advanced privacy protection, helping you stream confidently on your favorite devices.
                         </p>
@@ -39,7 +39,7 @@ const FeaturesSection = () => {
                         <div className="w-14 h-14 bg-sky-500/10 text-sky-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-[0_0_20px_rgba(14,165,233,0.15)]">
                             <FaRocket />
                         </div>
-                        <h4 className="text-xl font-bold text-white mb-3">High-Speed & Stable Servers</h4>
+                        <h3 className="text-xl font-bold text-white mb-3">High-Speed & Stable Servers</h3>
                         <p className="text-slate-400 leading-relaxed text-sm">
                             Powered by premium servers with 99.9% uptime, delivering smooth, buffer-free streaming in HD, Full HD, and 4K quality.
                         </p>
@@ -49,7 +49,7 @@ const FeaturesSection = () => {
                         <div className="w-14 h-14 bg-purple-500/10 text-purple-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-[0_0_20px_rgba(168,85,247,0.15)]">
                             <FaTv />
                         </div>
-                        <h4 className="text-xl font-bold text-white mb-3">35,000+ Live Channels & 140,000+ VOD</h4>
+                        <h3 className="text-xl font-bold text-white mb-3">35,000+ Live Channels & 140,000+ VOD</h3>
                         <p className="text-slate-400 leading-relaxed text-sm">
                             Watch premium sports, live TV, movies, TV series, PPV events, and international entertainment from the USA, Canada, UK, Europe, and beyond.
                         </p>
@@ -59,7 +59,7 @@ const FeaturesSection = () => {
                         <div className="w-14 h-14 bg-orange-500/10 text-orange-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-[0_0_20px_rgba(249,115,22,0.15)]">
                             <FaMobileAlt />
                         </div>
-                        <h4 className="text-xl font-bold text-white mb-3">Compatible with All Devices</h4>
+                        <h3 className="text-xl font-bold text-white mb-3">Compatible with All Devices</h3>
                         <p className="text-slate-400 leading-relaxed text-sm">
                             Works seamlessly on Smart TVs, Firestick, Android TV, MAG Box, smartphones, tablets, Windows, Mac, and more.
                         </p>
@@ -69,7 +69,7 @@ const FeaturesSection = () => {
                         <div className="w-14 h-14 bg-rose-500/10 text-rose-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-[0_0_20px_rgba(244,63,94,0.15)]">
                             <FaHeadset />
                         </div>
-                        <h4 className="text-xl font-bold text-white mb-3">24/7 Customer Support</h4>
+                        <h3 className="text-xl font-bold text-white mb-3">24/7 Customer Support</h3>
                         <p className="text-slate-400 leading-relaxed text-sm">
                             Our dedicated support team is available around the clock to assist with setup, troubleshooting, and subscription-related questions.
                         </p>

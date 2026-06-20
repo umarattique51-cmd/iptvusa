@@ -21,32 +21,32 @@ const DevicesSection = () => {
                 <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-12">
                     <div className="bg-slate-900/50 backdrop-blur-md border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:border-emerald-500/30 transition-all shadow-xl group">
                         <FaTv className="text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition-transform" />
-                        <h4 className="text-sm font-bold text-white">Smart TVs<br/><span className="text-xs text-slate-400 font-normal">(Samsung, LG & Android TV)</span></h4>
+                        <h3 className="text-sm font-bold text-white">Smart TVs<br/><span className="text-xs text-slate-400 font-normal">(Samsung, LG & Android TV)</span></h3>
                     </div>
 
                     <div className="bg-slate-900/50 backdrop-blur-md border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:border-emerald-500/30 transition-all shadow-xl group">
                         <FaFire className="text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition-transform" />
-                        <h4 className="text-sm font-bold text-white">Amazon Firestick<br/><span className="text-xs text-slate-400 font-normal">& Fire TV</span></h4>
+                        <h3 className="text-sm font-bold text-white">Amazon Firestick<br/><span className="text-xs text-slate-400 font-normal">& Fire TV</span></h3>
                     </div>
 
                     <div className="bg-slate-900/50 backdrop-blur-md border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:border-emerald-500/30 transition-all shadow-xl group">
                         <FaMobileAlt className="text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition-transform" />
-                        <h4 className="text-sm font-bold text-white">Smartphones<br/><span className="text-xs text-slate-400 font-normal">Android & iPhone/iPad</span></h4>
+                        <h3 className="text-sm font-bold text-white">Smartphones<br/><span className="text-xs text-slate-400 font-normal">Android & iPhone/iPad</span></h3>
                     </div>
 
                     <div className="bg-slate-900/50 backdrop-blur-md border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:border-emerald-500/30 transition-all shadow-xl group">
                         <FaLaptop className="text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition-transform" />
-                        <h4 className="text-sm font-bold text-white">Computers<br/><span className="text-xs text-slate-400 font-normal">Windows & Mac</span></h4>
+                        <h3 className="text-sm font-bold text-white">Computers<br/><span className="text-xs text-slate-400 font-normal">Windows & Mac</span></h3>
                     </div>
 
                     <div className="bg-slate-900/50 backdrop-blur-md border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:border-emerald-500/30 transition-all shadow-xl group">
                         <FaBox className="text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition-transform" />
-                        <h4 className="text-sm font-bold text-white">TV Boxes<br/><span className="text-xs text-slate-400 font-normal">MAG & Android TV</span></h4>
+                        <h3 className="text-sm font-bold text-white">TV Boxes<br/><span className="text-xs text-slate-400 font-normal">MAG & Android TV</span></h3>
                     </div>
 
                     <div className="bg-slate-900/50 backdrop-blur-md border border-white/5 p-6 rounded-2xl flex flex-col items-center text-center hover:border-emerald-500/30 transition-all shadow-xl group">
                         <FaSatelliteDish className="text-4xl text-emerald-400 mb-4 group-hover:scale-110 transition-transform" />
-                        <h4 className="text-sm font-bold text-white">Roku & More<br/><span className="text-xs text-slate-400 font-normal">Compatible Streaming</span></h4>
+                        <h3 className="text-sm font-bold text-white">Roku & More<br/><span className="text-xs text-slate-400 font-normal">Compatible Streaming</span></h3>
                     </div>
                 </div>
 

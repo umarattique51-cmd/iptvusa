@@ -4,7 +4,7 @@ import { SiPaypal } from 'react-icons/si';
 
 const CTASection = () => {
     const paymentMethods = [
-        { name: 'Card Payments', icon: <FaCreditCard className="text-3xl text-primary-orange" /> },
+        { name: 'Card Payments', icon: <FaCreditCard className="text-3xl text-primary-orange" title="Card Payments" /> },
         { name: 'PayPal', icon: <SiPaypal className="text-3xl text-accent-blue" /> },
         { name: 'Bank Transfer', icon: <FaCreditCard className="text-3xl text-accent-green" /> },
     ];
@@ -27,21 +27,21 @@ const CTASection = () => {
                     <div className="flex flex-wrap justify-center gap-12 sm:gap-20">
                         <div className="flex flex-col items-center gap-4 group">
                             <div className="w-20 h-20 bg-slate-950 rounded-2xl shadow-2xl flex items-center justify-center border border-white/5 transition-all duration-300 group-hover:border-primary-orange/50 group-hover:-translate-y-2">
-                                <FaCreditCard className="text-3xl text-primary-orange transition-transform group-hover:scale-110" />
+                                <FaCreditCard className="text-3xl text-primary-orange transition-transform group-hover:scale-110" title="Credit Card" />
                             </div>
                             <span className="text-sm font-bold text-slate-300 tracking-widest uppercase">Cards</span>
                         </div>
 
                         <div className="flex flex-col items-center gap-4 group">
                             <div className="w-20 h-20 bg-slate-950 rounded-2xl shadow-2xl flex items-center justify-center border border-white/5 transition-all duration-300 group-hover:border-primary-orange/50 group-hover:-translate-y-2">
-                                <SiPaypal className="text-3xl text-primary-orange transition-transform group-hover:scale-110" />
+                                <SiPaypal className="text-3xl text-primary-orange transition-transform group-hover:scale-110" title="PayPal" />
                             </div>
                             <span className="text-sm font-bold text-slate-300 tracking-widest uppercase">PayPal</span>
                         </div>
 
                         <div className="flex flex-col items-center gap-4 group">
                             <div className="w-20 h-20 bg-slate-950 rounded-2xl shadow-2xl flex items-center justify-center border border-white/5 transition-all duration-300 group-hover:border-primary-orange/50 group-hover:-translate-y-2">
-                                <FaMoneyBillWave className="text-3xl text-primary-orange transition-transform group-hover:scale-110" />
+                                <FaMoneyBillWave className="text-3xl text-primary-orange transition-transform group-hover:scale-110" title="Money Bill" />
                             </div>
                             <span className="text-sm font-bold text-slate-300 tracking-widest uppercase">Transfer</span>
                         </div>
