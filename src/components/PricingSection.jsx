@@ -34,17 +34,17 @@ const PricingSection = () => {
     ];
 
     const plans = [
-        { name: 'Month', price: '£14.99', period: 'per month', gradient: 'gradient-yellow-pink', color: 'bg-pink-500' },
-        { name: '3 Months', price: '£29.99', period: 'every 3 months', gradient: 'gradient-peach-strawberry', color: 'bg-rose-500' },
+        { name: 'Month', price: '$14.99', period: 'per month', gradient: 'gradient-yellow-pink', color: 'bg-pink-500' },
+        { name: '3 Months', price: '$29.99', period: 'every 3 months', gradient: 'gradient-peach-strawberry', color: 'bg-rose-500' },
         {
             name: '12 Months',
-            price: '£59.99',
+            price: '$59.99',
             period: 'per year',
             isPopular: true,
             badge: 'Hot Sale!',
             gradient: 'gradient-salmon-orange', color: 'bg-orange-500'
         },
-        { name: '6 Months', price: '£39.99', period: 'every six months', gradient: 'gradient-violet', color: 'bg-purple-500' },
+        { name: '6 Months', price: '$39.99', period: 'every six months', gradient: 'gradient-violet', color: 'bg-purple-500' },
     ];
 
     return (

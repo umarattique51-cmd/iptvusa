@@ -2,14 +2,14 @@
 export const CONTACT = {
     WHATSAPP_NUMBER: '447412300833',
     WHATSAPP_URL: 'https://wa.me/447412300833',
-    EMAIL: 'support@iptvuk.sbs',
+    EMAIL: 'support@iptvusahub.store',
     PHONE: '+44 7412 300833',
 };
 
 export const BRAND = {
-    NAME: 'IPTV UK',
-    TAGLINE: 'Premium UK IPTV Service',
-    CHANNELS: '28,000+',
+    NAME: 'IPTV USA',
+    TAGLINE: 'Premium USA IPTV Service',
+    CHANNELS: '35,000+',
 };
 
 export const TIMING = {
